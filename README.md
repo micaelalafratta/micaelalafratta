@@ -1,5 +1,5 @@
 # 💫 About Me
-### Data Analyst | Business Insights & Data Storytelling | SQL · Python · Power BI · Tableau
+### Data-Driven Communications Strategy · Insights into Business Decisions · Data Literacy & AI Ethics
 
 I don’t just query databases; I find the narrative hidden within them. 
 With experience leading international projects and strategic communication, 
