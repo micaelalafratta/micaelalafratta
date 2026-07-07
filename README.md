@@ -1,5 +1,5 @@
 # 💫 About Me
-### Data-Driven Communications Strategy · Insights into Business Decisions · Data Literacy & AI Ethics
+### Data Analyst with a governance mindset | Data literacy and EU compliance | AI ethics grounded in human rights | CDMP Associate (DAMA)
 
 I don’t just query databases; I find the narrative hidden within them. 
 With experience leading international projects and strategic communication, 
