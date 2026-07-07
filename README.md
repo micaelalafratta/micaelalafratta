@@ -1,26 +1,15 @@
 # 💫 About Me
 ### Data Analyst with a governance mindset | Data literacy and EU compliance | AI ethics grounded in human rights | CDMP Associate (DAMA)
 
-I don’t just query databases; I find the narrative hidden within them. 
-With experience leading international projects and strategic communication, 
-I bridge the gap between complex data and evidence-based decision-making.
-
----
-
-### 🌟 My Core Value: Data Storytelling & AI Ethics
-* **Strategic Interpretation:** Acting as the "translator" who turns business complexity into clear, evidence-based narratives for **C-Suite & Stakeholders**.
-* **Visual Narrative:** Expert in crafting interactive dashboards that don't just show metrics, but tell the story of the customer journey and operational efficiency.
-* **AI Ethics & Human Rights:** Leveraging my **MA in Human Rights** to provide a rigorous ethical framework, identifying algorithmic bias and ensuring digital dignity.
-* **Impact-Driven Communication:** Ensuring data insights lead to actual behavioral change and smarter, more responsible decision-making.
-
-### 🚀 Expertise & Project Focus
-* **Data Governance:** Designing KPIs for global frameworks (Erasmus+, LIFE) with a focus on ROI and long-term sustainability.
-* **SaaS & Product Optimization:** Analyzing customer journeys to refine sales funnels through storytelling and web analytics.
-* **Methodology:** Expert in **Stakeholder Discovery**, **Requirements Gathering**, and **Strategic Marketing** applied to data environments.
-
----
-
-> *"Analyzing data means understanding what it reveals and, above all, what it conceals. My goal is to combine technical rigor with an ethical lens to turn information into real, human, and sustainable impact."*
+My work has always been the same: taking something complex and explaining it so people understand it and know what to do with it. Eight years in international communications taught me that information without context is worth very little.
+ 
+When I started working with data, I found the same problem in a new place: organisations with regulation on top of them, data everywhere, and no clear idea of where to start. That is where I fit.
+ 
+I work with data by building my own projects in SQL, Python and Power BI, like an observatory of the Spanish labour market that documents its whole pipeline with governance criteria. I understand the legal framework because I hold a Master's in Human Rights. And I hold the CDMP Associate certification from DAMA to formalise that knowledge in data management. I know how to explain it because I have done it for years with very different audiences, in English, French and Spanish, across more than 15 countries and with over 200 people trained.
+ 
+What I am looking for now is to help organisations have not just governance frameworks, but teams who understand what they mean and know how to apply them. That takes someone who understands the rules, can explain them to any team, and measures whether they are working.
+ 
+And if this resonates, let's talk.
 
 ## 🌐 Socials & Contact
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/micaela-lafratta-ramos/) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:micaelalafratta.jobs@gmail.com)
