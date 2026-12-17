@@ -1,15 +1,19 @@
 # 💫 About Me
 ### Data Governance Professional | CDMP Associate DAMA | Ethics & AI Governance | Data Architecture
 
-My work has always been the same: taking something complex and explaining it so people understand it and know what to do with it. Eight years in international communications taught me that information without context is worth very little.
- 
-When I started working with data, I found the same problem in a new place: organisations with regulation on top of them, data everywhere, and no clear idea of where to start. That is where I fit.
- 
-I work with data by building my own projects in SQL, Python and Power BI, like an observatory of the Spanish labour market that documents its whole pipeline with governance criteria. I understand the legal framework because I hold a Master's in Human Rights. And I hold the CDMP Associate certification from DAMA to formalise that knowledge in data management. I know how to explain it because I have done it for years with very different audiences, in English, French and Spanish, across more than 15 countries and with over 200 people trained.
- 
-What I am looking for now is to help organisations have not just governance frameworks, but teams who understand what they mean and know how to apply them. That takes someone who understands the rules, can explain them to any team, and measures whether they are working.
- 
-And if this resonates, let's talk.
+Data Governance Professional at Capgemini and DAMA CDMP Associate. I'm interested in data governance applied to AI, and in AI ethics: what data it uses, where that data comes from, who is accountable for it and who is affected by the results.
+
+I currently work in a Data Architecture team, where I validate data models and check that they meet standards, so that information is reliable, consistent and traceable.
+
+I took an unusual path to get here, and it helps me every day:
+
+• A Master's in Human Rights Law, which taught me to ask who could be harmed by a decision and how to protect them. It's the foundation for how I approach AI ethics.
+
+• Eight years in communications and international cooperation, across more than 15 countries, training over 200 people in Spanish, English and French. A data policy works when people understand it and apply it.
+
+• SQL, Python and Power BI, which I use in my own projects, such as a Spanish labour market observatory with a pipeline documented according to governance criteria.
+
+I write here about data governance, human rights and AI. If you're interested in where they meet, let's talk.
 
 ## 🌐 Socials & Contact
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/micaela-lafratta-ramos/) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:micaelalafratta.jobs@gmail.com)
