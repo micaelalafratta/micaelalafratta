@@ -1,5 +1,5 @@
 # 💫 About Me
-### Data Analyst with a governance mindset | Data literacy and EU compliance | AI ethics grounded in human rights | CDMP Associate (DAMA)
+### Data Governance Professional | CDMP Associate DAMA | Ethics & AI Governance | Data Architecture
 
 My work has always been the same: taking something complex and explaining it so people understand it and know what to do with it. Eight years in international communications taught me that information without context is worth very little.
  
